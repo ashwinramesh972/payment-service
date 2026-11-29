@@ -23,7 +23,7 @@ services:
     ports:
       - "5434:5432"
     healthcheck:
-      test: ["CMD-SHELL", "pg_isready -U payments"]
+      test: ["CMD-SHELL", "pg_isready -U payments -d payments_db"]
       interval: 5s
       retries: 10
 
