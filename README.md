@@ -5,6 +5,8 @@ Payment service — Stripe checkout, subscriptions, refunds and webhooks. Publis
 A standalone Flask service built to be reused across my projects. First used by
 [Evenza](https://github.com/ashwinramesh972/Evenza).
 
+> **Status: work in progress.** The service skeleton, Docker setup and CI are in place; the Stripe checkout, subscription, refund and webhook endpoints are being built next.
+
 **Stack:** Flask · SQLAlchemy · PostgreSQL · Redis · Docker
 
 ## Run it on its own
