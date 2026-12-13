@@ -3,9 +3,9 @@
 Payment service — Stripe checkout, subscriptions, refunds and webhooks. Publishes payment events on Redis Streams so the calling project can react.
 
 A standalone Flask service built to be reused across my projects. First used by
+[Evenza](https://github.com/ashwinramesh972/Evenza).
 
 > **Status: work in progress.** The service skeleton, Docker setup and CI are in place; the Stripe checkout, subscription, refund and webhook endpoints are being built next.
-[Evenza](https://github.com/ashwinramesh972/Evenza).
 
 **Stack:** Flask · SQLAlchemy · PostgreSQL · Redis · Docker
 
